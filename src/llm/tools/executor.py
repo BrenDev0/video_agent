@@ -1,27 +1,11 @@
 import asyncio
-from collections.abc import Awaitable
 import inspect
-from pydantic import BaseModel, Field
 
 from ..domain import MessageRole
 
-
-def tell_time(city: str):
-    print("tool called with city: ", city)
-    return "17:53"
-
-class TellTime(BaseModel):
-    "tell the time based on the city givin"
-    city: str = Field(
-        description="the city the user wants the time for"
-    )
-
-
 def get_tool(tool_name: str): 
     print("Searching tool registy for ", tool_name)
-    resgistry = {
-        'TellTime': tell_time
-    }
+    resgistry = {}
 
     tool = resgistry.get(tool_name)
 
