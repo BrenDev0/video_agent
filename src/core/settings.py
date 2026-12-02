@@ -7,6 +7,8 @@ class AppSettings(BaseSettings):
 
     OPENAI_API_KEY: str
 
+    ALLOWED_ORIGINS: list = ["localhost:8000"]
+
 
 
 settings = AppSettings()
