@@ -5,9 +5,10 @@ class AppSettings(BaseSettings):
         env_file='.env'
     )
 
-    OPENAI_API_KEY: str
+    ALLOWED_ORIGINS: list = ["http://localhost:8000"]
 
-    ALLOWED_ORIGINS: list = ["localhost:8000"]
+    DATABASE_URL: str
+    OPENAI_API_KEY: str
 
 
 
